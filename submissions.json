@@ -110,6 +110,16 @@
     ]
   },
   {
+    "id": 1773,
+    "title": "Count Items Matching a Rule",
+    "title_slug": "count-items-matching-a-rule",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "String"
+    ]
+  },
+  {
     "id": 2011,
     "title": "Final Value of Variable After Performing Operations",
     "title_slug": "final-value-of-variable-after-performing-operations",
