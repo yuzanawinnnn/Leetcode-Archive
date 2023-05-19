@@ -91,6 +91,16 @@
     ]
   },
   {
+    "id": 1528,
+    "title": "Shuffle String",
+    "title_slug": "shuffle-string",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "String"
+    ]
+  },
+  {
     "id": 1678,
     "title": "Goal Parser Interpretation",
     "title_slug": "goal-parser-interpretation",
