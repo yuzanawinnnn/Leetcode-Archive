@@ -150,6 +150,15 @@
     ]
   },
   {
+    "id": 1844,
+    "title": "Replace All Digits with Characters",
+    "title_slug": "replace-all-digits-with-characters",
+    "difficulty": "Easy",
+    "skills": [
+      "String"
+    ]
+  },
+  {
     "id": 2011,
     "title": "Final Value of Variable After Performing Operations",
     "title_slug": "final-value-of-variable-after-performing-operations",
