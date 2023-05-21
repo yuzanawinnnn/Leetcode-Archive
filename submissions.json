@@ -72,6 +72,15 @@
     ]
   },
   {
+    "id": 709,
+    "title": "To Lower Case",
+    "title_slug": "to-lower-case",
+    "difficulty": "Easy",
+    "skills": [
+      "String"
+    ]
+  },
+  {
     "id": 771,
     "title": "Jewels and Stones",
     "title_slug": "jewels-and-stones",
