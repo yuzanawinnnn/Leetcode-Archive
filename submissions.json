@@ -169,5 +169,17 @@
       "Array",
       "String"
     ]
+  },
+  {
+    "id": 2418,
+    "title": "Sort the People",
+    "title_slug": "sort-the-people",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Hash Table",
+      "Sorting",
+      "String"
+    ]
   }
 ]
