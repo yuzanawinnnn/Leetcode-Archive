@@ -189,6 +189,17 @@
     ]
   },
   {
+    "id": 1941,
+    "title": "Check if All Characters Have Equal Number of Occurrences",
+    "title_slug": "check-if-all-characters-have-equal-number-of-occurrences",
+    "difficulty": "Easy",
+    "skills": [
+      "Counting",
+      "Hash Table",
+      "String"
+    ]
+  },
+  {
     "id": 1967,
     "title": "Number of Strings That Appear as Substrings in Word",
     "title_slug": "number-of-strings-that-appear-as-substrings-in-word",
