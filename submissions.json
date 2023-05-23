@@ -199,6 +199,15 @@
     ]
   },
   {
+    "id": 1880,
+    "title": "Check if Word Equals Summation of Two Words",
+    "title_slug": "check-if-word-equals-summation-of-two-words",
+    "difficulty": "Easy",
+    "skills": [
+      "String"
+    ]
+  },
+  {
     "id": 1941,
     "title": "Check if All Characters Have Equal Number of Occurrences",
     "title_slug": "check-if-all-characters-have-equal-number-of-occurrences",
