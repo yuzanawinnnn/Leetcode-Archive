@@ -265,6 +265,17 @@
     ]
   },
   {
+    "id": 2586,
+    "title": "Count the Number of Vowel Strings in Range",
+    "title_slug": "count-the-number-of-vowel-strings-in-range",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Counting",
+      "String"
+    ]
+  },
+  {
     "id": 2678,
     "title": "Number of Senior Citizens",
     "title_slug": "number-of-senior-citizens",
