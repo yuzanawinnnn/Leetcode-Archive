@@ -283,6 +283,15 @@
     ]
   },
   {
+    "id": 2124,
+    "title": "Check if All A's Appears Before All B's",
+    "title_slug": "check-if-all-as-appears-before-all-bs",
+    "difficulty": "Easy",
+    "skills": [
+      "String"
+    ]
+  },
+  {
     "id": 2185,
     "title": "Counting Words With a Given Prefix",
     "title_slug": "counting-words-with-a-given-prefix",
