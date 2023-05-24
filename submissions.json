@@ -282,6 +282,17 @@
     ]
   },
   {
+    "id": 2283,
+    "title": "Check if Number Has Equal Digit Count and Digit Value",
+    "title_slug": "check-if-number-has-equal-digit-count-and-digit-value",
+    "difficulty": "Easy",
+    "skills": [
+      "Counting",
+      "Hash Table",
+      "String"
+    ]
+  },
+  {
     "id": 2418,
     "title": "Sort the People",
     "title_slug": "sort-the-people",
