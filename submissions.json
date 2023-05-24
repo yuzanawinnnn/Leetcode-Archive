@@ -270,6 +270,15 @@
     ]
   },
   {
+    "id": 2042,
+    "title": "Check if Numbers Are Ascending in a Sentence",
+    "title_slug": "check-if-numbers-are-ascending-in-a-sentence",
+    "difficulty": "Easy",
+    "skills": [
+      "String"
+    ]
+  },
+  {
     "id": 2053,
     "title": "Kth Distinct String in an Array",
     "title_slug": "kth-distinct-string-in-an-array",
