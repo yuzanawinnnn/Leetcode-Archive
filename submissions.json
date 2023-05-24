@@ -132,6 +132,15 @@
     ]
   },
   {
+    "id": 824,
+    "title": "Goat Latin",
+    "title_slug": "goat-latin",
+    "difficulty": "Easy",
+    "skills": [
+      "String"
+    ]
+  },
+  {
     "id": 1108,
     "title": "Defanging an IP Address",
     "title_slug": "defanging-an-ip-address",
