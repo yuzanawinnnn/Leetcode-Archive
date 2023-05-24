@@ -141,6 +141,17 @@
     ]
   },
   {
+    "id": 929,
+    "title": "Unique Email Addresses",
+    "title_slug": "unique-email-addresses",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Hash Table",
+      "String"
+    ]
+  },
+  {
     "id": 1108,
     "title": "Defanging an IP Address",
     "title_slug": "defanging-an-ip-address",
