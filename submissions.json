@@ -273,6 +273,18 @@
     ]
   },
   {
+    "id": 2085,
+    "title": "Count Common Words With One Occurrence",
+    "title_slug": "count-common-words-with-one-occurrence",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Counting",
+      "Hash Table",
+      "String"
+    ]
+  },
+  {
     "id": 2114,
     "title": "Maximum Number of Words Found in Sentences",
     "title_slug": "maximum-number-of-words-found-in-sentences",
