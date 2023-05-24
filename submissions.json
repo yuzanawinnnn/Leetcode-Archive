@@ -326,6 +326,17 @@
     ]
   },
   {
+    "id": 2309,
+    "title": "Greatest English Letter in Upper and Lower Case",
+    "title_slug": "greatest-english-letter-in-upper-and-lower-case",
+    "difficulty": "Easy",
+    "skills": [
+      "Enumeration",
+      "Hash Table",
+      "String"
+    ]
+  },
+  {
     "id": 2418,
     "title": "Sort the People",
     "title_slug": "sort-the-people",
