@@ -249,6 +249,16 @@
     ]
   },
   {
+    "id": 1929,
+    "title": "Concatenation of Array",
+    "title_slug": "concatenation-of-array",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Simulation"
+    ]
+  },
+  {
     "id": 1941,
     "title": "Check if All Characters Have Equal Number of Occurrences",
     "title_slug": "check-if-all-characters-have-equal-number-of-occurrences",
