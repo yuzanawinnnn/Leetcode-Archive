@@ -184,6 +184,16 @@
     ]
   },
   {
+    "id": 1389,
+    "title": "Create Target Array in the Given Order",
+    "title_slug": "create-target-array-in-the-given-order",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Simulation"
+    ]
+  },
+  {
     "id": 1470,
     "title": "Shuffle the Array",
     "title_slug": "shuffle-the-array",
