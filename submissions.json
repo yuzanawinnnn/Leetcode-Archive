@@ -344,6 +344,16 @@
     ]
   },
   {
+    "id": 2138,
+    "title": "Divide a String Into Groups of Size k",
+    "title_slug": "divide-a-string-into-groups-of-size-k",
+    "difficulty": "Easy",
+    "skills": [
+      "Simulation",
+      "String"
+    ]
+  },
+  {
     "id": 2185,
     "title": "Counting Words With a Given Prefix",
     "title_slug": "counting-words-with-a-given-prefix",
