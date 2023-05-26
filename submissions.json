@@ -354,6 +354,19 @@
     ]
   },
   {
+    "id": 1979,
+    "title": "Find Greatest Common Divisor of Array",
+    "title_slug": "find-greatest-common-divisor-of-array",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Euclidean Algorithm",
+      "Greatest Common Divisor",
+      "Math",
+      "Number Theory"
+    ]
+  },
+  {
     "id": 2000,
     "title": "Reverse Prefix of Word",
     "title_slug": "reverse-prefix-of-word",
