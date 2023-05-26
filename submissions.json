@@ -235,6 +235,17 @@
     ]
   },
   {
+    "id": 1588,
+    "title": "Sum of All Odd Length Subarrays",
+    "title_slug": "sum-of-all-odd-length-subarrays",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Math",
+      "Prefix Sum"
+    ]
+  },
+  {
     "id": 1678,
     "title": "Goal Parser Interpretation",
     "title_slug": "goal-parser-interpretation",
