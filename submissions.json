@@ -496,6 +496,15 @@
     ]
   },
   {
+    "id": 2129,
+    "title": "Capitalize the Title",
+    "title_slug": "capitalize-the-title",
+    "difficulty": "Easy",
+    "skills": [
+      "String"
+    ]
+  },
+  {
     "id": 2138,
     "title": "Divide a String Into Groups of Size k",
     "title_slug": "divide-a-string-into-groups-of-size-k",
