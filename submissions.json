@@ -495,6 +495,15 @@
     ]
   },
   {
+    "id": 2264,
+    "title": "Largest 3-Same-Digit Number in String",
+    "title_slug": "largest-3-same-digit-number-in-string",
+    "difficulty": "Easy",
+    "skills": [
+      "String"
+    ]
+  },
+  {
     "id": 2283,
     "title": "Check if Number Has Equal Digit Count and Digit Value",
     "title_slug": "check-if-number-has-equal-digit-count-and-digit-value",
