@@ -206,6 +206,16 @@
     ]
   },
   {
+    "id": 1207,
+    "title": "Unique Number of Occurrences",
+    "title_slug": "unique-number-of-occurrences",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Hash Table"
+    ]
+  },
+  {
     "id": 1295,
     "title": "Find Numbers with Even Number of Digits",
     "title_slug": "find-numbers-with-even-number-of-digits",
