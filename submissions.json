@@ -487,6 +487,17 @@
     ]
   },
   {
+    "id": 2032,
+    "title": "Two Out of Three",
+    "title_slug": "two-out-of-three",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Bit Manipulation",
+      "Hash Table"
+    ]
+  },
+  {
     "id": 2042,
     "title": "Check if Numbers Are Ascending in a Sentence",
     "title_slug": "check-if-numbers-are-ascending-in-a-sentence",
