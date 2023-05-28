@@ -477,6 +477,17 @@
     ]
   },
   {
+    "id": 2089,
+    "title": "Find Target Indices After Sorting Array",
+    "title_slug": "find-target-indices-after-sorting-array",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Binary Search",
+      "Sorting"
+    ]
+  },
+  {
     "id": 2114,
     "title": "Maximum Number of Words Found in Sentences",
     "title_slug": "maximum-number-of-words-found-in-sentences",
