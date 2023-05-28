@@ -185,6 +185,17 @@
     ]
   },
   {
+    "id": 977,
+    "title": "Squares of a Sorted Array",
+    "title_slug": "squares-of-a-sorted-array",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Sorting",
+      "Two Pointers"
+    ]
+  },
+  {
     "id": 1051,
     "title": "Height Checker",
     "title_slug": "height-checker",
