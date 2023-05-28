@@ -152,6 +152,17 @@
     ]
   },
   {
+    "id": 905,
+    "title": "Sort Array By Parity",
+    "title_slug": "sort-array-by-parity",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Sorting",
+      "Two Pointers"
+    ]
+  },
+  {
     "id": 929,
     "title": "Unique Email Addresses",
     "title_slug": "unique-email-addresses",
