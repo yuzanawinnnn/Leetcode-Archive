@@ -174,6 +174,18 @@
     ]
   },
   {
+    "id": 1051,
+    "title": "Height Checker",
+    "title_slug": "height-checker",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Bubble Sort",
+      "Counting Sort",
+      "Sorting"
+    ]
+  },
+  {
     "id": 1108,
     "title": "Defanging an IP Address",
     "title_slug": "defanging-an-ip-address",
