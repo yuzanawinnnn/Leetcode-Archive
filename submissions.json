@@ -519,6 +519,16 @@
     ]
   },
   {
+    "id": 1945,
+    "title": "Sum of Digits of String After Convert",
+    "title_slug": "sum-of-digits-of-string-after-convert",
+    "difficulty": "Easy",
+    "skills": [
+      "Simulation",
+      "String"
+    ]
+  },
+  {
     "id": 1967,
     "title": "Number of Strings That Appear as Substrings in Word",
     "title_slug": "number-of-strings-that-appear-as-substrings-in-word",
