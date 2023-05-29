@@ -259,6 +259,20 @@
     ]
   },
   {
+    "id": 1122,
+    "title": "Relative Sort Array",
+    "title_slug": "relative-sort-array",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Bubble Sort",
+      "Counting Sort",
+      "Hash Table",
+      "Quicksort",
+      "Sorting"
+    ]
+  },
+  {
     "id": 1207,
     "title": "Unique Number of Occurrences",
     "title_slug": "unique-number-of-occurrences",
