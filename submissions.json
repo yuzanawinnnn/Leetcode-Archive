@@ -104,6 +104,18 @@
     ]
   },
   {
+    "id": 389,
+    "title": "Find the Difference",
+    "title_slug": "find-the-difference",
+    "difficulty": "Easy",
+    "skills": [
+      "Bit Manipulation",
+      "Hash Table",
+      "Sorting",
+      "String"
+    ]
+  },
+  {
     "id": 496,
     "title": "Next Greater Element I",
     "title_slug": "next-greater-element-i",
