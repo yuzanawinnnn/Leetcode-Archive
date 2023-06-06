@@ -387,6 +387,15 @@
     ]
   },
   {
+    "id": 1507,
+    "title": "Reformat Date",
+    "title_slug": "reformat-date",
+    "difficulty": "Easy",
+    "skills": [
+      "String"
+    ]
+  },
+  {
     "id": 1512,
     "title": "Number of Good Pairs",
     "title_slug": "number-of-good-pairs",
