@@ -372,6 +372,15 @@
     ]
   },
   {
+    "id": 1431,
+    "title": "Kids With the Greatest Number of Candies",
+    "title_slug": "kids-with-the-greatest-number-of-candies",
+    "difficulty": "Easy",
+    "skills": [
+      "Array"
+    ]
+  },
+  {
     "id": 1450,
     "title": "Number of Students Doing Homework at a Given Time",
     "title_slug": "number-of-students-doing-homework-at-a-given-time",
