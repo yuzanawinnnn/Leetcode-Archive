@@ -142,6 +142,17 @@
     ]
   },
   {
+    "id": 506,
+    "title": "Relative Ranks",
+    "title_slug": "relative-ranks",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Heap (Priority Queue)",
+      "Sorting"
+    ]
+  },
+  {
     "id": 520,
     "title": "Detect Capital",
     "title_slug": "detect-capital",
