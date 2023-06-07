@@ -786,6 +786,17 @@
     ]
   },
   {
+    "id": 2190,
+    "title": "Most Frequent Number Following Key In an Array",
+    "title_slug": "most-frequent-number-following-key-in-an-array",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Counting",
+      "Hash Table"
+    ]
+  },
+  {
     "id": 2264,
     "title": "Largest 3-Same-Digit Number in String",
     "title_slug": "largest-3-same-digit-number-in-string",
