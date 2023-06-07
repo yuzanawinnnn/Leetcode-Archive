@@ -764,6 +764,17 @@
     ]
   },
   {
+    "id": 2148,
+    "title": "Count Elements With Strictly Smaller and Greater Elements ",
+    "title_slug": "count-elements-with-strictly-smaller-and-greater-elements",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Counting",
+      "Sorting"
+    ]
+  },
+  {
     "id": 2185,
     "title": "Counting Words With a Given Prefix",
     "title_slug": "counting-words-with-a-given-prefix",
