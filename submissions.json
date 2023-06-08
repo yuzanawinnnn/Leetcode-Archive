@@ -822,6 +822,18 @@
     ]
   },
   {
+    "id": 2154,
+    "title": "Keep Multiplying Found Values by Two",
+    "title_slug": "keep-multiplying-found-values-by-two",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Hash Table",
+      "Simulation",
+      "Sorting"
+    ]
+  },
+  {
     "id": 2185,
     "title": "Counting Words With a Given Prefix",
     "title_slug": "counting-words-with-a-given-prefix",
