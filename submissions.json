@@ -952,6 +952,16 @@
     ]
   },
   {
+    "id": 2553,
+    "title": "Separate the Digits in an Array",
+    "title_slug": "separate-the-digits-in-an-array",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Simulation"
+    ]
+  },
+  {
     "id": 2586,
     "title": "Count the Number of Vowel Strings in Range",
     "title_slug": "count-the-number-of-vowel-strings-in-range",
