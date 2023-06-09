@@ -727,6 +727,15 @@
     ]
   },
   {
+    "id": 2016,
+    "title": "Maximum Difference Between Increasing Elements",
+    "title_slug": "maximum-difference-between-increasing-elements",
+    "difficulty": "Easy",
+    "skills": [
+      "Array"
+    ]
+  },
+  {
     "id": 2032,
     "title": "Two Out of Three",
     "title_slug": "two-out-of-three",
