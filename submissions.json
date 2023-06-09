@@ -893,6 +893,15 @@
     ]
   },
   {
+    "id": 2239,
+    "title": "Find Closest Number to Zero",
+    "title_slug": "find-closest-number-to-zero",
+    "difficulty": "Easy",
+    "skills": [
+      "Array"
+    ]
+  },
+  {
     "id": 2264,
     "title": "Largest 3-Same-Digit Number in String",
     "title_slug": "largest-3-same-digit-number-in-string",
