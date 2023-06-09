@@ -97,6 +97,7 @@
 | 2283 | [Check if Number Has Equal Digit Count and Digit Value](https://leetcode.com/problems/check-if-number-has-equal-digit-count-and-digit-value) | Easy | `Counting` `Hash Table` `String` |
 | 2309 | [Greatest English Letter in Upper and Lower Case](https://leetcode.com/problems/greatest-english-letter-in-upper-and-lower-case) | Easy | `Enumeration` `Hash Table` `String` |
 | 2367 | [Number of Arithmetic Triplets](https://leetcode.com/problems/number-of-arithmetic-triplets) | Easy | `Array` `Enumeration` `Hash Table` `Two Pointers` |
+| 2404 | [Most Frequent Even Element](https://leetcode.com/problems/most-frequent-even-element) | Easy | `Array` `Counting` `Hash Table` |
 | 2418 | [Sort the People](https://leetcode.com/problems/sort-the-people) | Easy | `Array` `Hash Table` `Sorting` `String` |
 | 2441 | [Largest Positive Integer That Exists With Its Negative](https://leetcode.com/problems/largest-positive-integer-that-exists-with-its-negative) | Easy | `Array` `Hash Table` `Sorting` `Two Pointers` |
 | 2451 | [Odd String Difference](https://leetcode.com/problems/odd-string-difference) | Easy | `Array` `Hash Table` `String` |

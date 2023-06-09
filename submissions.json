@@ -955,6 +955,17 @@
     ]
   },
   {
+    "id": 2404,
+    "title": "Most Frequent Even Element",
+    "title_slug": "most-frequent-even-element",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Counting",
+      "Hash Table"
+    ]
+  },
+  {
     "id": 2418,
     "title": "Sort the People",
     "title_slug": "sort-the-people",
