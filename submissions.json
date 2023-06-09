@@ -1022,5 +1022,16 @@
       "Array",
       "String"
     ]
+  },
+  {
+    "id": 2706,
+    "title": "Buy Two Chocolates",
+    "title_slug": "buy-two-chocolates",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Greedy",
+      "Sorting"
+    ]
   }
 ]
