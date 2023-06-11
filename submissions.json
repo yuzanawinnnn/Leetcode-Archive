@@ -636,6 +636,16 @@
     ]
   },
   {
+    "id": 1796,
+    "title": "Second Largest Digit in a String",
+    "title_slug": "second-largest-digit-in-a-string",
+    "difficulty": "Easy",
+    "skills": [
+      "Hash Table",
+      "String"
+    ]
+  },
+  {
     "id": 1812,
     "title": "Determine Color of a Chessboard Square",
     "title_slug": "determine-color-of-a-chessboard-square",
