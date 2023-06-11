@@ -724,6 +724,17 @@
     ]
   },
   {
+    "id": 1961,
+    "title": "Check If String Is a Prefix of Array",
+    "title_slug": "check-if-string-is-a-prefix-of-array",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "String",
+      "Two Pointers"
+    ]
+  },
+  {
     "id": 1967,
     "title": "Number of Strings That Appear as Substrings in Word",
     "title_slug": "number-of-strings-that-appear-as-substrings-in-word",
