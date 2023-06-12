@@ -240,6 +240,16 @@
     ]
   },
   {
+    "id": 744,
+    "title": "Find Smallest Letter Greater Than Target",
+    "title_slug": "find-smallest-letter-greater-than-target",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Binary Search"
+    ]
+  },
+  {
     "id": 747,
     "title": "Largest Number At Least Twice of Others",
     "title_slug": "largest-number-at-least-twice-of-others",
