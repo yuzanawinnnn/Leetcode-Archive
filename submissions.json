@@ -472,6 +472,16 @@
     ]
   },
   {
+    "id": 1422,
+    "title": "Maximum Score After Splitting a String",
+    "title_slug": "maximum-score-after-splitting-a-string",
+    "difficulty": "Easy",
+    "skills": [
+      "Prefix Sum",
+      "String"
+    ]
+  },
+  {
     "id": 1431,
     "title": "Kids With the Greatest Number of Candies",
     "title_slug": "kids-with-the-greatest-number-of-candies",
