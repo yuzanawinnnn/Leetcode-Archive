@@ -211,6 +211,16 @@
     ]
   },
   {
+    "id": 605,
+    "title": "Can Place Flowers",
+    "title_slug": "can-place-flowers",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Greedy"
+    ]
+  },
+  {
     "id": 657,
     "title": "Robot Return to Origin",
     "title_slug": "robot-return-to-origin",
