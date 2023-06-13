@@ -1330,5 +1330,15 @@
     "skills": [
       "String"
     ]
+  },
+  {
+    "id": 2733,
+    "title": "Neither Minimum nor Maximum",
+    "title_slug": "neither-minimum-nor-maximum",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Sorting"
+    ]
   }
 ]
