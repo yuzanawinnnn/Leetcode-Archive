@@ -452,6 +452,17 @@
     ]
   },
   {
+    "id": 1002,
+    "title": "Find Common Characters",
+    "title_slug": "find-common-characters",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Hash Table",
+      "String"
+    ]
+  },
+  {
     "id": 1051,
     "title": "Height Checker",
     "title_slug": "height-checker",
