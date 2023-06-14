@@ -839,6 +839,17 @@
     ]
   },
   {
+    "id": 1859,
+    "title": "Sorting the Sentence",
+    "title_slug": "sorting-the-sentence",
+    "difficulty": "Easy",
+    "skills": [
+      "Bubble Sort",
+      "Sorting",
+      "String"
+    ]
+  },
+  {
     "id": 1880,
     "title": "Check if Word Equals Summation of Two Words",
     "title_slug": "check-if-word-equals-summation-of-two-words",
