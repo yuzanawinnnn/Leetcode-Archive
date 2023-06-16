@@ -1314,6 +1314,16 @@
     ]
   },
   {
+    "id": 2574,
+    "title": "Left and Right Sum Differences",
+    "title_slug": "left-and-right-sum-differences",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Prefix Sum"
+    ]
+  },
+  {
     "id": 2586,
     "title": "Count the Number of Vowel Strings in Range",
     "title_slug": "count-the-number-of-vowel-strings-in-range",
