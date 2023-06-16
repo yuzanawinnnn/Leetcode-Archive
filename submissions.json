@@ -737,6 +737,16 @@
     ]
   },
   {
+    "id": 1572,
+    "title": "Matrix Diagonal Sum",
+    "title_slug": "matrix-diagonal-sum",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Matrix"
+    ]
+  },
+  {
     "id": 1588,
     "title": "Sum of All Odd Length Subarrays",
     "title_slug": "sum-of-all-odd-length-subarrays",
