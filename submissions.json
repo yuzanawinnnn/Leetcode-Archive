@@ -1212,6 +1212,16 @@
     ]
   },
   {
+    "id": 2215,
+    "title": "Find the Difference of Two Arrays",
+    "title_slug": "find-the-difference-of-two-arrays",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Hash Table"
+    ]
+  },
+  {
     "id": 2239,
     "title": "Find Closest Number to Zero",
     "title_slug": "find-closest-number-to-zero",
