@@ -1025,6 +1025,17 @@
     ]
   },
   {
+    "id": 2006,
+    "title": "Count Number of Pairs With Absolute Difference K",
+    "title_slug": "count-number-of-pairs-with-absolute-difference-k",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Counting",
+      "Hash Table"
+    ]
+  },
+  {
     "id": 2011,
     "title": "Final Value of Variable After Performing Operations",
     "title_slug": "final-value-of-variable-after-performing-operations",
