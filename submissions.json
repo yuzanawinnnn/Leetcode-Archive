@@ -541,6 +541,15 @@
     ]
   },
   {
+    "id": 1313,
+    "title": "Decompress Run-Length Encoded List",
+    "title_slug": "decompress-run-length-encoded-list",
+    "difficulty": "Easy",
+    "skills": [
+      "Array"
+    ]
+  },
+  {
     "id": 1346,
     "title": "Check If N and Its Double Exist",
     "title_slug": "check-if-n-and-its-double-exist",
