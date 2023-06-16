@@ -748,6 +748,16 @@
     ]
   },
   {
+    "id": 1662,
+    "title": "Check If Two String Arrays are Equivalent",
+    "title_slug": "check-if-two-string-arrays-are-equivalent",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "String"
+    ]
+  },
+  {
     "id": 1672,
     "title": "Richest Customer Wealth",
     "title_slug": "richest-customer-wealth",
