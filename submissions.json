@@ -1342,6 +1342,17 @@
     ]
   },
   {
+    "id": 2475,
+    "title": "Number of Unequal Triplets in Array",
+    "title_slug": "number-of-unequal-triplets-in-array",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Hash Table",
+      "Sorting"
+    ]
+  },
+  {
     "id": 2496,
     "title": "Maximum Value of a String in an Array",
     "title_slug": "maximum-value-of-a-string-in-an-array",
