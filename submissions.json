@@ -1377,6 +1377,17 @@
     ]
   },
   {
+    "id": 2460,
+    "title": "Apply Operations to an Array",
+    "title_slug": "apply-operations-to-an-array",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Simulation",
+      "Two Pointers"
+    ]
+  },
+  {
     "id": 2475,
     "title": "Number of Unequal Triplets in Array",
     "title_slug": "number-of-unequal-triplets-in-array",
