@@ -901,6 +901,18 @@
     ]
   },
   {
+    "id": 1700,
+    "title": "Number of Students Unable to Eat Lunch",
+    "title_slug": "number-of-students-unable-to-eat-lunch",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Queue",
+      "Simulation",
+      "Stack"
+    ]
+  },
+  {
     "id": 1704,
     "title": "Determine if String Halves Are Alike",
     "title_slug": "determine-if-string-halves-are-alike",
