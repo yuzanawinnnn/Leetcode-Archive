@@ -1377,6 +1377,17 @@
     ]
   },
   {
+    "id": 2399,
+    "title": "Check Distances Between Same Letters",
+    "title_slug": "check-distances-between-same-letters",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Hash Table",
+      "String"
+    ]
+  },
+  {
     "id": 2404,
     "title": "Most Frequent Even Element",
     "title_slug": "most-frequent-even-element",
