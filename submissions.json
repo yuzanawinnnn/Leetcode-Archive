@@ -1675,6 +1675,16 @@
     ]
   },
   {
+    "id": 2717,
+    "title": "Semi-Ordered Permutation",
+    "title_slug": "semi-ordered-permutation",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Simulation"
+    ]
+  },
+  {
     "id": 2729,
     "title": "Check if The Number is Fascinating",
     "title_slug": "check-if-the-number-is-fascinating",
