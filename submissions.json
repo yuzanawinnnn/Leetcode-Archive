@@ -1240,6 +1240,17 @@
     ]
   },
   {
+    "id": 2073,
+    "title": "Time Needed to Buy Tickets",
+    "title_slug": "time-needed-to-buy-tickets",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Queue",
+      "Simulation"
+    ]
+  },
+  {
     "id": 2085,
     "title": "Count Common Words With One Occurrence",
     "title_slug": "count-common-words-with-one-occurrence",
