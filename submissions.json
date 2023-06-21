@@ -1323,6 +1323,17 @@
     ]
   },
   {
+    "id": 2144,
+    "title": "Minimum Cost of Buying Candies With Discount",
+    "title_slug": "minimum-cost-of-buying-candies-with-discount",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Greedy",
+      "Sorting"
+    ]
+  },
+  {
     "id": 2148,
     "title": "Count Elements With Strictly Smaller and Greater Elements ",
     "title_slug": "count-elements-with-strictly-smaller-and-greater-elements",
