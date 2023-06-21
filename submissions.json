@@ -676,6 +676,17 @@
     ]
   },
   {
+    "id": 1394,
+    "title": "Find Lucky Integer in an Array",
+    "title_slug": "find-lucky-integer-in-an-array",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Counting",
+      "Hash Table"
+    ]
+  },
+  {
     "id": 1408,
     "title": "String Matching in an Array",
     "title_slug": "string-matching-in-an-array",
