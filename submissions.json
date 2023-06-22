@@ -1603,6 +1603,19 @@
     ]
   },
   {
+    "id": 2500,
+    "title": "Delete Greatest Value in Each Row",
+    "title_slug": "delete-greatest-value-in-each-row",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Heap (Priority Queue)",
+      "Matrix",
+      "Simulation",
+      "Sorting"
+    ]
+  },
+  {
     "id": 2529,
     "title": "Maximum Count of Positive Integer and Negative Integer",
     "title_slug": "maximum-count-of-positive-integer-and-negative-integer",
