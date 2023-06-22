@@ -1670,6 +1670,17 @@
     ]
   },
   {
+    "id": 2558,
+    "title": "Take Gifts From the Richest Pile",
+    "title_slug": "take-gifts-from-the-richest-pile",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Heap (Priority Queue)",
+      "Simulation"
+    ]
+  },
+  {
     "id": 2562,
     "title": "Find the Array Concatenation Value",
     "title_slug": "find-the-array-concatenation-value",
