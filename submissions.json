@@ -1095,6 +1095,17 @@
     ]
   },
   {
+    "id": 1913,
+    "title": "Maximum Product Difference Between Two Pairs",
+    "title_slug": "maximum-product-difference-between-two-pairs",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Quicksort",
+      "Sorting"
+    ]
+  },
+  {
     "id": 1920,
     "title": "Build Array from Permutation",
     "title_slug": "build-array-from-permutation",
