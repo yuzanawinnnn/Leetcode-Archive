@@ -1481,6 +1481,16 @@
     ]
   },
   {
+    "id": 2255,
+    "title": "Count Prefixes of a Given String",
+    "title_slug": "count-prefixes-of-a-given-string",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "String"
+    ]
+  },
+  {
     "id": 2264,
     "title": "Largest 3-Same-Digit Number in String",
     "title_slug": "largest-3-same-digit-number-in-string",
