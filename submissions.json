@@ -484,6 +484,16 @@
     ]
   },
   {
+    "id": 860,
+    "title": "Lemonade Change",
+    "title_slug": "lemonade-change",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Greedy"
+    ]
+  },
+  {
     "id": 884,
     "title": "Uncommon Words from Two Sentences",
     "title_slug": "uncommon-words-from-two-sentences",
