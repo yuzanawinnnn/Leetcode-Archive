@@ -311,6 +311,16 @@
     ]
   },
   {
+    "id": 414,
+    "title": "Third Maximum Number",
+    "title_slug": "third-maximum-number",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Sorting"
+    ]
+  },
+  {
     "id": 448,
     "title": "Find All Numbers Disappeared in an Array",
     "title_slug": "find-all-numbers-disappeared-in-an-array",
