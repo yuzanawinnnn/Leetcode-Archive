@@ -1878,6 +1878,16 @@
     ]
   },
   {
+    "id": 2660,
+    "title": "Determine the Winner of a Bowling Game",
+    "title_slug": "determine-the-winner-of-a-bowling-game",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Simulation"
+    ]
+  },
+  {
     "id": 2678,
     "title": "Number of Senior Citizens",
     "title_slug": "number-of-senior-citizens",
