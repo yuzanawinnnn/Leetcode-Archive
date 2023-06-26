@@ -1573,6 +1573,18 @@
     ]
   },
   {
+    "id": 2273,
+    "title": "Find Resultant Array After Removing Anagrams",
+    "title_slug": "find-resultant-array-after-removing-anagrams",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Hash Table",
+      "Sorting",
+      "String"
+    ]
+  },
+  {
     "id": 2283,
     "title": "Check if Number Has Equal Digit Count and Digit Value",
     "title_slug": "check-if-number-has-equal-digit-count-and-digit-value",
