@@ -1962,6 +1962,16 @@
     ]
   },
   {
+    "id": 2716,
+    "title": "Minimize String Length",
+    "title_slug": "minimize-string-length",
+    "difficulty": "Easy",
+    "skills": [
+      "Hash Table",
+      "String"
+    ]
+  },
+  {
     "id": 2717,
     "title": "Semi-Ordered Permutation",
     "title_slug": "semi-ordered-permutation",
