@@ -1617,6 +1617,18 @@
     ]
   },
   {
+    "id": 2351,
+    "title": "First Letter to Appear Twice",
+    "title_slug": "first-letter-to-appear-twice",
+    "difficulty": "Easy",
+    "skills": [
+      "Bit Manipulation",
+      "Counting",
+      "Hash Table",
+      "String"
+    ]
+  },
+  {
     "id": 2357,
     "title": "Make Array Zero by Subtracting Equal Amounts",
     "title_slug": "make-array-zero-by-subtracting-equal-amounts",
