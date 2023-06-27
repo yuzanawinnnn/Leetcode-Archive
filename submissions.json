@@ -1139,6 +1139,16 @@
     ]
   },
   {
+    "id": 1832,
+    "title": "Check if the Sentence Is Pangram",
+    "title_slug": "check-if-the-sentence-is-pangram",
+    "difficulty": "Easy",
+    "skills": [
+      "Hash Table",
+      "String"
+    ]
+  },
+  {
     "id": 1844,
     "title": "Replace All Digits with Characters",
     "title_slug": "replace-all-digits-with-characters",
