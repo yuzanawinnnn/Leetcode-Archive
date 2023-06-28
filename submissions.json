@@ -1218,6 +1218,17 @@
     ]
   },
   {
+    "id": 1893,
+    "title": "Check if All the Integers in a Range Are Covered",
+    "title_slug": "check-if-all-the-integers-in-a-range-are-covered",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Hash Table",
+      "Prefix Sum"
+    ]
+  },
+  {
     "id": 1913,
     "title": "Maximum Product Difference Between Two Pairs",
     "title_slug": "maximum-product-difference-between-two-pairs",
