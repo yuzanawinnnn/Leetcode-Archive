@@ -1059,6 +1059,16 @@
     ]
   },
   {
+    "id": 1732,
+    "title": "Find the Highest Altitude",
+    "title_slug": "find-the-highest-altitude",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Prefix Sum"
+    ]
+  },
+  {
     "id": 1748,
     "title": "Sum of Unique Elements",
     "title_slug": "sum-of-unique-elements",
