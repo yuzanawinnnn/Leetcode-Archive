@@ -1765,6 +1765,18 @@
     ]
   },
   {
+    "id": 2465,
+    "title": "Number of Distinct Averages",
+    "title_slug": "number-of-distinct-averages",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Hash Table",
+      "Sorting",
+      "Two Pointers"
+    ]
+  },
+  {
     "id": 2475,
     "title": "Number of Unequal Triplets in Array",
     "title_slug": "number-of-unequal-triplets-in-array",
