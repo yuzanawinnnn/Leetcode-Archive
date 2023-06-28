@@ -1069,6 +1069,15 @@
     ]
   },
   {
+    "id": 1741,
+    "title": "Find Total Time Spent by Each Employee",
+    "title_slug": "find-total-time-spent-by-each-employee",
+    "difficulty": "Easy",
+    "skills": [
+      "Database"
+    ]
+  },
+  {
     "id": 1748,
     "title": "Sum of Unique Elements",
     "title_slug": "sum-of-unique-elements",
