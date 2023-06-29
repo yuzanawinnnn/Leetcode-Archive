@@ -1037,6 +1037,15 @@
     ]
   },
   {
+    "id": 1694,
+    "title": "Reformat Phone Number",
+    "title_slug": "reformat-phone-number",
+    "difficulty": "Easy",
+    "skills": [
+      "String"
+    ]
+  },
+  {
     "id": 1700,
     "title": "Number of Students Unable to Eat Lunch",
     "title_slug": "number-of-students-unable-to-eat-lunch",
