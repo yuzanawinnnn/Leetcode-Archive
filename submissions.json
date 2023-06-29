@@ -1634,6 +1634,16 @@
     ]
   },
   {
+    "id": 2243,
+    "title": "Calculate Digit Sum of a String",
+    "title_slug": "calculate-digit-sum-of-a-string",
+    "difficulty": "Easy",
+    "skills": [
+      "Simulation",
+      "String"
+    ]
+  },
+  {
     "id": 2255,
     "title": "Count Prefixes of a Given String",
     "title_slug": "count-prefixes-of-a-given-string",
