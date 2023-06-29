@@ -1717,6 +1717,17 @@
     ]
   },
   {
+    "id": 2287,
+    "title": "Rearrange Characters to Make Target String",
+    "title_slug": "rearrange-characters-to-make-target-string",
+    "difficulty": "Easy",
+    "skills": [
+      "Counting",
+      "Hash Table",
+      "String"
+    ]
+  },
+  {
     "id": 2309,
     "title": "Greatest English Letter in Upper and Lower Case",
     "title_slug": "greatest-english-letter-in-upper-and-lower-case",
