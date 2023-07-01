@@ -698,6 +698,16 @@
     ]
   },
   {
+    "id": 1154,
+    "title": "Day of the Year",
+    "title_slug": "day-of-the-year",
+    "difficulty": "Easy",
+    "skills": [
+      "Math",
+      "String"
+    ]
+  },
+  {
     "id": 1189,
     "title": "Maximum Number of Balloons",
     "title_slug": "maximum-number-of-balloons",
