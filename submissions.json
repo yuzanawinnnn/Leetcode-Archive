@@ -1021,6 +1021,15 @@
     ]
   },
   {
+    "id": 1556,
+    "title": "Thousand Separator",
+    "title_slug": "thousand-separator",
+    "difficulty": "Easy",
+    "skills": [
+      "String"
+    ]
+  },
+  {
     "id": 1572,
     "title": "Matrix Diagonal Sum",
     "title_slug": "matrix-diagonal-sum",
