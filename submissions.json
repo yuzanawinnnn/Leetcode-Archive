@@ -511,6 +511,17 @@
     ]
   },
   {
+    "id": 784,
+    "title": "Letter Case Permutation",
+    "title_slug": "letter-case-permutation",
+    "difficulty": "Medium",
+    "skills": [
+      "Backtracking",
+      "Bit Manipulation",
+      "String"
+    ]
+  },
+  {
     "id": 804,
     "title": "Unique Morse Code Words",
     "title_slug": "unique-morse-code-words",
