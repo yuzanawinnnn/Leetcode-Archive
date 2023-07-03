@@ -1534,6 +1534,18 @@
     ]
   },
   {
+    "id": 2023,
+    "title": "Number of Pairs of Strings With Concatenation Equal to Target",
+    "title_slug": "number-of-pairs-of-strings-with-concatenation-equal-to-target",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Counting",
+      "Hash Table",
+      "String"
+    ]
+  },
+  {
     "id": 2032,
     "title": "Two Out of Three",
     "title_slug": "two-out-of-three",
