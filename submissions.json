@@ -532,6 +532,17 @@
     ]
   },
   {
+    "id": 791,
+    "title": "Custom Sort String",
+    "title_slug": "custom-sort-string",
+    "difficulty": "Medium",
+    "skills": [
+      "Hash Table",
+      "Sorting",
+      "String"
+    ]
+  },
+  {
     "id": 804,
     "title": "Unique Morse Code Words",
     "title_slug": "unique-morse-code-words",
