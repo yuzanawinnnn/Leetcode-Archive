@@ -180,6 +180,16 @@
     ]
   },
   {
+    "id": 137,
+    "title": "Single Number II",
+    "title_slug": "single-number-ii",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Bit Manipulation"
+    ]
+  },
+  {
     "id": 151,
     "title": "Reverse Words in a String",
     "title_slug": "reverse-words-in-a-string",
