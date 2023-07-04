@@ -267,6 +267,16 @@
     ]
   },
   {
+    "id": 338,
+    "title": "Counting Bits",
+    "title_slug": "counting-bits",
+    "difficulty": "Easy",
+    "skills": [
+      "Bit Manipulation",
+      "Dynamic Programming"
+    ]
+  },
+  {
     "id": 344,
     "title": "Reverse String",
     "title_slug": "reverse-string",
