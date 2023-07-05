@@ -2023,6 +2023,16 @@
     ]
   },
   {
+    "id": 2413,
+    "title": "Smallest Even Multiple",
+    "title_slug": "smallest-even-multiple",
+    "difficulty": "Easy",
+    "skills": [
+      "Math",
+      "Number Theory"
+    ]
+  },
+  {
     "id": 2418,
     "title": "Sort the People",
     "title_slug": "sort-the-people",
