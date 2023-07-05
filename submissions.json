@@ -1862,6 +1862,15 @@
     ]
   },
   {
+    "id": 2235,
+    "title": "Add Two Integers",
+    "title_slug": "add-two-integers",
+    "difficulty": "Easy",
+    "skills": [
+      "Math"
+    ]
+  },
+  {
     "id": 2239,
     "title": "Find Closest Number to Zero",
     "title_slug": "find-closest-number-to-zero",
