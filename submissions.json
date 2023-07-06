@@ -1228,6 +1228,16 @@
     ]
   },
   {
+    "id": 1688,
+    "title": "Count of Matches in Tournament",
+    "title_slug": "count-of-matches-in-tournament",
+    "difficulty": "Easy",
+    "skills": [
+      "Math",
+      "Simulation"
+    ]
+  },
+  {
     "id": 1694,
     "title": "Reformat Phone Number",
     "title_slug": "reformat-phone-number",
