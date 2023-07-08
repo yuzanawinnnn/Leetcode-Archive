@@ -961,6 +961,17 @@
     ]
   },
   {
+    "id": 1399,
+    "title": "Count Largest Group",
+    "title_slug": "count-largest-group",
+    "difficulty": "Easy",
+    "skills": [
+      "Counting",
+      "Hash Table",
+      "Math"
+    ]
+  },
+  {
     "id": 1408,
     "title": "String Matching in an Array",
     "title_slug": "string-matching-in-an-array",
