@@ -2124,6 +2124,19 @@
     ]
   },
   {
+    "id": 2427,
+    "title": "Number of Common Factors",
+    "title_slug": "number-of-common-factors",
+    "difficulty": "Easy",
+    "skills": [
+      "Enumeration",
+      "Euclidean Algorithm",
+      "Greatest Common Divisor",
+      "Math",
+      "Number Theory"
+    ]
+  },
+  {
     "id": 2441,
     "title": "Largest Positive Integer That Exists With Its Negative",
     "title_slug": "largest-positive-integer-that-exists-with-its-negative",
