@@ -1289,6 +1289,15 @@
     ]
   },
   {
+    "id": 1716,
+    "title": "Calculate Money in Leetcode Bank",
+    "title_slug": "calculate-money-in-leetcode-bank",
+    "difficulty": "Easy",
+    "skills": [
+      "Math"
+    ]
+  },
+  {
     "id": 1732,
     "title": "Find the Highest Altitude",
     "title_slug": "find-the-highest-altitude",
