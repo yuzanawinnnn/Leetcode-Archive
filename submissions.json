@@ -2203,6 +2203,18 @@
     ]
   },
   {
+    "id": 2442,
+    "title": "Count Number of Distinct Integers After Reverse Operations",
+    "title_slug": "count-number-of-distinct-integers-after-reverse-operations",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Counting",
+      "Hash Table",
+      "Math"
+    ]
+  },
+  {
     "id": 2451,
     "title": "Odd String Difference",
     "title_slug": "odd-string-difference",
