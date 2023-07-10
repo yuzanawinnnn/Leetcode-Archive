@@ -1859,6 +1859,15 @@
     ]
   },
   {
+    "id": 2119,
+    "title": "A Number After a Double Reversal",
+    "title_slug": "a-number-after-a-double-reversal",
+    "difficulty": "Easy",
+    "skills": [
+      "Math"
+    ]
+  },
+  {
     "id": 2124,
     "title": "Check if All A's Appears Before All B's",
     "title_slug": "check-if-all-as-appears-before-all-bs",
