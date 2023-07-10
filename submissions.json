@@ -2123,6 +2123,17 @@
     ]
   },
   {
+    "id": 2396,
+    "title": "Strictly Palindromic Number",
+    "title_slug": "strictly-palindromic-number",
+    "difficulty": "Medium",
+    "skills": [
+      "Brainteaser",
+      "Math",
+      "Two Pointers"
+    ]
+  },
+  {
     "id": 2399,
     "title": "Check Distances Between Same Letters",
     "title_slug": "check-distances-between-same-letters",
