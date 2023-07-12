@@ -1351,6 +1351,16 @@
     ]
   },
   {
+    "id": 1720,
+    "title": "Decode XORed Array",
+    "title_slug": "decode-xored-array",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Bit Manipulation"
+    ]
+  },
+  {
     "id": 1732,
     "title": "Find the Highest Altitude",
     "title_slug": "find-the-highest-altitude",
