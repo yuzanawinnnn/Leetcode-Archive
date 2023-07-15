@@ -2525,6 +2525,16 @@
     ]
   },
   {
+    "id": 2600,
+    "title": "K Items With the Maximum Sum",
+    "title_slug": "k-items-with-the-maximum-sum",
+    "difficulty": "Easy",
+    "skills": [
+      "Greedy",
+      "Math"
+    ]
+  },
+  {
     "id": 2605,
     "title": "Form Smallest Number From Two Digit Arrays",
     "title_slug": "form-smallest-number-from-two-digit-arrays",
