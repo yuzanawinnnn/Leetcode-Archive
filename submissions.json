@@ -1339,6 +1339,16 @@
     ]
   },
   {
+    "id": 1646,
+    "title": "Get Maximum in Generated Array",
+    "title_slug": "get-maximum-in-generated-array",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Simulation"
+    ]
+  },
+  {
     "id": 1662,
     "title": "Check If Two String Arrays are Equivalent",
     "title_slug": "check-if-two-string-arrays-are-equivalent",
