@@ -2185,6 +2185,17 @@
     ]
   },
   {
+    "id": 2269,
+    "title": "Find the K-Beauty of a Number",
+    "title_slug": "find-the-k-beauty-of-a-number",
+    "difficulty": "Easy",
+    "skills": [
+      "Math",
+      "Sliding Window",
+      "String"
+    ]
+  },
+  {
     "id": 2273,
     "title": "Find Resultant Array After Removing Anagrams",
     "title_slug": "find-resultant-array-after-removing-anagrams",
