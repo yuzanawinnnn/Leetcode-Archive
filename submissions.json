@@ -2792,6 +2792,16 @@
     ]
   },
   {
+    "id": 2785,
+    "title": "Sort Vowels in a String",
+    "title_slug": "sort-vowels-in-a-string",
+    "difficulty": "Medium",
+    "skills": [
+      "Sorting",
+      "String"
+    ]
+  },
+  {
     "id": 2788,
     "title": "Split Strings by Separator",
     "title_slug": "split-strings-by-separator",
