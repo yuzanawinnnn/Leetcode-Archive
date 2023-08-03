@@ -2468,6 +2468,15 @@
     ]
   },
   {
+    "id": 2490,
+    "title": "Circular Sentence",
+    "title_slug": "circular-sentence",
+    "difficulty": "Easy",
+    "skills": [
+      "String"
+    ]
+  },
+  {
     "id": 2496,
     "title": "Maximum Value of a String in an Array",
     "title_slug": "maximum-value-of-a-string-in-an-array",
