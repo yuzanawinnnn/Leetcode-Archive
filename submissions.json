@@ -1398,6 +1398,17 @@
     ]
   },
   {
+    "id": 1636,
+    "title": "Sort Array by Increasing Frequency",
+    "title_slug": "sort-array-by-increasing-frequency",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Hash Table",
+      "Sorting"
+    ]
+  },
+  {
     "id": 1646,
     "title": "Get Maximum in Generated Array",
     "title_slug": "get-maximum-in-generated-array",
