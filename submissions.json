@@ -893,6 +893,16 @@
     ]
   },
   {
+    "id": 985,
+    "title": "Sum of Even Numbers After Queries",
+    "title_slug": "sum-of-even-numbers-after-queries",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Simulation"
+    ]
+  },
+  {
     "id": 1002,
     "title": "Find Common Characters",
     "title_slug": "find-common-characters",
