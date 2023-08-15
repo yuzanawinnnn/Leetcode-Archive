@@ -2363,6 +2363,15 @@
     ]
   },
   {
+    "id": 2315,
+    "title": "Count Asterisks",
+    "title_slug": "count-asterisks",
+    "difficulty": "Easy",
+    "skills": [
+      "String"
+    ]
+  },
+  {
     "id": 2351,
     "title": "First Letter to Appear Twice",
     "title_slug": "first-letter-to-appear-twice",
