@@ -2519,6 +2519,15 @@
     ]
   },
   {
+    "id": 2432,
+    "title": "The Employee That Worked on the Longest Task",
+    "title_slug": "the-employee-that-worked-on-the-longest-task",
+    "difficulty": "Easy",
+    "skills": [
+      "Array"
+    ]
+  },
+  {
     "id": 2441,
     "title": "Largest Positive Integer That Exists With Its Negative",
     "title_slug": "largest-positive-integer-that-exists-with-its-negative",
