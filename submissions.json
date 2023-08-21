@@ -2728,6 +2728,17 @@
     ]
   },
   {
+    "id": 2545,
+    "title": "Sort the Students by Their Kth Score",
+    "title_slug": "sort-the-students-by-their-kth-score",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Matrix",
+      "Sorting"
+    ]
+  },
+  {
     "id": 2553,
     "title": "Separate the Digits in an Array",
     "title_slug": "separate-the-digits-in-an-array",
