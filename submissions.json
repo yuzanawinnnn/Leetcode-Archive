@@ -1452,6 +1452,16 @@
     ]
   },
   {
+    "id": 1640,
+    "title": "Check Array Formation Through Concatenation",
+    "title_slug": "check-array-formation-through-concatenation",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Hash Table"
+    ]
+  },
+  {
     "id": 1646,
     "title": "Get Maximum in Generated Array",
     "title_slug": "get-maximum-in-generated-array",
