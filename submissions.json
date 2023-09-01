@@ -1465,6 +1465,16 @@
     ]
   },
   {
+    "id": 1624,
+    "title": "Largest Substring Between Two Equal Characters",
+    "title_slug": "largest-substring-between-two-equal-characters",
+    "difficulty": "Easy",
+    "skills": [
+      "Hash Table",
+      "String"
+    ]
+  },
+  {
     "id": 1636,
     "title": "Sort Array by Increasing Frequency",
     "title_slug": "sort-array-by-increasing-frequency",
