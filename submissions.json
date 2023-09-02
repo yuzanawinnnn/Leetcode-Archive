@@ -1096,6 +1096,17 @@
     ]
   },
   {
+    "id": 1324,
+    "title": "Print Words Vertically",
+    "title_slug": "print-words-vertically",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Simulation",
+      "String"
+    ]
+  },
+  {
     "id": 1337,
     "title": "The K Weakest Rows in a Matrix",
     "title_slug": "the-k-weakest-rows-in-a-matrix",
