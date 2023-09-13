@@ -2158,6 +2158,16 @@
     ]
   },
   {
+    "id": 2079,
+    "title": "Watering Plants",
+    "title_slug": "watering-plants",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Simulation"
+    ]
+  },
+  {
     "id": 2085,
     "title": "Count Common Words With One Occurrence",
     "title_slug": "count-common-words-with-one-occurrence",
