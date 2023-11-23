@@ -2546,6 +2546,16 @@
     ]
   },
   {
+    "id": 2325,
+    "title": "Decode the Message",
+    "title_slug": "decode-the-message",
+    "difficulty": "Easy",
+    "skills": [
+      "Hash Table",
+      "String"
+    ]
+  },
+  {
     "id": 2351,
     "title": "First Letter to Appear Twice",
     "title_slug": "first-letter-to-appear-twice",
