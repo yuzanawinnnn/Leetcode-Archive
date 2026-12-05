@@ -1,10 +1,5 @@
 name: LeetCode Synchronizer
-
-on:
-  workflow_dispatch: # Lets you trigger a sync manually anytime
-  schedule:
-    - cron: '0 0 * * *' # Runs automatically once a day
-
+on: workflow_dispatch
 jobs:
   build:
     runs-on: ubuntu-latest
