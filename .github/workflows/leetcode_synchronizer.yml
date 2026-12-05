@@ -1,5 +1,13 @@
 name: LeetCode Synchronizer
-on: workflow_dispatch
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 0 * * *'
+
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
